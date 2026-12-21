@@ -1,0 +1,4 @@
+venv/
+audit.log
+mcp-stderr.log
+__pycache__/

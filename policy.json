@@ -1,0 +1,5 @@
+{
+  "restartable": ["cowrie", "suricata", "juiceshop", "uptime-kuma", "searxng", "scrutiny",
+                  "adguardhome", "gitea", "grafana", "prometheus", "node-exporter", "seclab-exporter"],
+  "max_actions_per_hour": 5
+}
